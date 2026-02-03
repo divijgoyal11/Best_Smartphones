@@ -1,0 +1,7 @@
+[build]
+  # No build command for this static site. Publish site root.
+  publish = "."
+
+[dev]
+  port = 8888
+  framework = "static"

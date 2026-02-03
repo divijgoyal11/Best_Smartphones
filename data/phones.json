@@ -1,0 +1,79 @@
+{
+  "phones": [
+    {
+      "id": "iphone-15-pro-max",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "year": 2025,
+      "price": "$1199",
+      "rating": 4.8,
+      "tagline": "Best-in-class performance and video capture.",
+      "display": {"size": 6.7, "type": "OLED", "resolution": "2796×1290"},
+      "soc": "A18 Pro",
+      "memory": "8GB / 512GB",
+      "battery": 4500,
+      "camera": {"primary": 48},
+      "notes": "Excellent performance, polished software, top-tier video recording. Premium price."
+    },
+    {
+      "id": "samsung-s24-ultra",
+      "brand": "Samsung",
+      "model": "Galaxy S24 Ultra",
+      "year": 2025,
+      "price": "$1299",
+      "rating": 4.7,
+      "tagline": "Feature-packed: best zoom and display in its class.",
+      "display": {"size": 6.8, "type": "AMOLED", "resolution": "3088×1440"},
+      "soc": "Snapdragon 8 Gen 4",
+      "memory": "12GB / 512GB",
+      "battery": 5000,
+      "camera": {"primary": 200},
+      "notes": "Outstanding camera versatility and long battery life; heavier than rivals."
+    },
+    {
+      "id": "google-pixel-8-pro",
+      "brand": "Google",
+      "model": "Pixel 8 Pro",
+      "year": 2025,
+      "price": "$899",
+      "rating": 4.5,
+      "tagline": "Smarter photos and AI features baked into Android.",
+      "display": {"size": 6.7, "type": "LTPO OLED", "resolution": "3120×1440"},
+      "soc": "Google Tensor G4",
+      "memory": "12GB / 256GB",
+      "battery": 4850,
+      "camera": {"primary": 50},
+      "notes": "Excellent computational photography, clean Android, fast updates."
+    },
+    {
+      "id": "oneplus-12",
+      "brand": "OnePlus",
+      "model": "OnePlus 12",
+      "year": 2025,
+      "price": "$799",
+      "rating": 4.4,
+      "tagline": "Speedy performance and fast charging for a reasonable price.",
+      "display": {"size": 6.8, "type": "AMOLED", "resolution": "3168×1440"},
+      "soc": "Snapdragon 8 Gen 4",
+      "memory": "12GB / 256GB",
+      "battery": 5200,
+      "camera": {"primary": 50},
+      "notes": "Top performance and one of the fastest charging experiences."
+    },
+    {
+      "id": "xiaomi-14-pro",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14 Pro",
+      "year": 2025,
+      "price": "$999",
+      "rating": 4.3,
+      "tagline": "Flagship specs and aggressive value.",
+      "display": {"size": 6.73, "type": "OLED", "resolution": "3200×1440"},
+      "soc": "Snapdragon 8 Gen 4",
+      "memory": "12GB / 512GB",
+      "battery": 4900,
+      "camera": {"primary": 50},
+      "notes": "Great hardware for the price; MIUI is feature-rich but opinionated."
+    }
+  ]
+}
