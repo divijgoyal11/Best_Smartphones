@@ -25,3 +25,14 @@ body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe
 .modal-content{width:min(820px,95%);background:var(--card);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
 .modal-close{background:transparent;border:0;color:var(--muted);font-size:26px;position:absolute;right:20px;top:18px}
 @media (max-width:540px){.controls{flex-direction:column}.specs{flex-direction:column;gap:8px}}
+
+/* New page styles for SPA */
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.nav{display:flex;gap:12px}
+.nav a{color:var(--muted);text-decoration:none;padding:6px 8px;border-radius:8px}
+.nav a.active{color:var(--accent);background:rgba(0,194,168,0.06)}
+.hero{padding:28px;background:linear-gradient(90deg, rgba(0,194,168,0.04), rgba(96,165,250,0.02));border-radius:12px;margin:20px 0}
+.phone-img{width:100%;max-width:220px;border-radius:12px;object-fit:cover}
+.details-grid{display:grid;grid-template-columns:1fr 2fr;gap:18px}
+@media (max-width:860px){.details-grid{grid-template-columns:1fr}}
+

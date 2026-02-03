@@ -8,12 +8,16 @@
       "price": "$1199",
       "rating": 4.8,
       "tagline": "Best-in-class performance and video capture.",
+      "image": "/assets/iphone-15-pro-max.svg",
       "display": {"size": 6.7, "type": "OLED", "resolution": "2796×1290"},
       "soc": "A18 Pro",
       "memory": "8GB / 512GB",
       "battery": 4500,
-      "camera": {"primary": 48},
-      "notes": "Excellent performance, polished software, top-tier video recording. Premium price."
+      "camera": {"primary": 48, "wide": 12, "tele": 12},
+      "performance_score": 98,
+      "notes": "Excellent performance, polished software, top-tier video recording. Premium price.",
+      "colors": ["Black","Silver","Blue"],
+      "variants": ["256GB","512GB","1TB"]
     },
     {
       "id": "samsung-s24-ultra",
@@ -23,12 +27,16 @@
       "price": "$1299",
       "rating": 4.7,
       "tagline": "Feature-packed: best zoom and display in its class.",
+      "image": "/assets/samsung-s24-ultra.svg",
       "display": {"size": 6.8, "type": "AMOLED", "resolution": "3088×1440"},
       "soc": "Snapdragon 8 Gen 4",
       "memory": "12GB / 512GB",
       "battery": 5000,
-      "camera": {"primary": 200},
-      "notes": "Outstanding camera versatility and long battery life; heavier than rivals."
+      "camera": {"primary": 200, "wide": 12, "tele": 10},
+      "performance_score": 96,
+      "notes": "Outstanding camera versatility and long battery life; heavier than rivals.",
+      "colors": ["Phantom Black","Gray","Pink"],
+      "variants": ["256GB","512GB"]
     },
     {
       "id": "google-pixel-8-pro",
@@ -38,12 +46,16 @@
       "price": "$899",
       "rating": 4.5,
       "tagline": "Smarter photos and AI features baked into Android.",
+      "image": "/assets/google-pixel-8-pro.svg",
       "display": {"size": 6.7, "type": "LTPO OLED", "resolution": "3120×1440"},
       "soc": "Google Tensor G4",
       "memory": "12GB / 256GB",
       "battery": 4850,
-      "camera": {"primary": 50},
-      "notes": "Excellent computational photography, clean Android, fast updates."
+      "camera": {"primary": 50, "wide": 12, "tele": 48},
+      "performance_score": 90,
+      "notes": "Excellent computational photography, clean Android, fast updates.",
+      "colors": ["Obsidian","Porcelain"],
+      "variants": ["128GB","256GB"]
     },
     {
       "id": "oneplus-12",
@@ -53,12 +65,16 @@
       "price": "$799",
       "rating": 4.4,
       "tagline": "Speedy performance and fast charging for a reasonable price.",
+      "image": "/assets/oneplus-12.svg",
       "display": {"size": 6.8, "type": "AMOLED", "resolution": "3168×1440"},
       "soc": "Snapdragon 8 Gen 4",
       "memory": "12GB / 256GB",
       "battery": 5200,
-      "camera": {"primary": 50},
-      "notes": "Top performance and one of the fastest charging experiences."
+      "camera": {"primary": 50, "wide": 12, "tele": 32},
+      "performance_score": 94,
+      "notes": "Top performance and one of the fastest charging experiences.",
+      "colors": ["Black","Green"],
+      "variants": ["256GB","512GB"]
     },
     {
       "id": "xiaomi-14-pro",
@@ -68,12 +84,16 @@
       "price": "$999",
       "rating": 4.3,
       "tagline": "Flagship specs and aggressive value.",
+      "image": "/assets/xiaomi-14-pro.svg",
       "display": {"size": 6.73, "type": "OLED", "resolution": "3200×1440"},
       "soc": "Snapdragon 8 Gen 4",
       "memory": "12GB / 512GB",
       "battery": 4900,
-      "camera": {"primary": 50},
-      "notes": "Great hardware for the price; MIUI is feature-rich but opinionated."
+      "camera": {"primary": 50, "wide": 12, "tele": 10},
+      "performance_score": 92,
+      "notes": "Great hardware for the price; MIUI is feature-rich but opinionated.",
+      "colors": ["Black","Silver","Pink"],
+      "variants": ["256GB","512GB"]
     }
   ]
 }
